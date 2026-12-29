@@ -12,7 +12,7 @@ Read in this order.
 - [Resource directory](resources/README.md): navigation by need for people and agents: what to read, which skill to use, the closed-loop output contract.
 - [Use BlackSwanLabz with your own AI](resources/using-with-your-ai.md): quick start and copy-paste agent instruction for the 50-Question OS Bootstrap; a procedure, not evidence.
 
-- [Visual Handoff skill](skills/blackswanlabz-visual-handoff/SKILL.md): Knowledge Transfer Kit addendum for paired situation/expected-deliverable visuals, accessible read-back and independent verification; a procedure, not evidence of deployment.
+- [Visual Handoff skill](skills/blackswanlabz-visual-handoff/SKILL.md): Whole-business Knowledge Transfer Kit addendum for paired situation/expected-deliverable visuals, cross-department handoffs, accessible teach-back and independent verification. [Department playbook](skills/blackswanlabz-visual-handoff/references/department-playbook.md) includes finance, IT, production, receiving, reception, operations, logistics and other functions; a procedure, not evidence of deployment.
 
 ## Thesis
 - [The Intelligence Infrastructure Mismatch](00-thesis/intelligence-infrastructure-mismatch.md): the problem statement; capability is scaling faster than the economy can absorb it.
