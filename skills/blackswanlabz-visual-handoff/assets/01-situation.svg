@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc" width="1200" height="800" viewBox="0 0 1200 800">
+<title id="title">Visual A: observed inventory discrepancy</title><desc id="desc">Synthetic example. Ledger shows negative eight, physical location has zero, unregistered receipt scenario predicts thirty-two. Cause unknown; compare evidence and ask whether a withdrawal remained incomplete.</desc>
+<rect width="1200" height="800" fill="#f4f5f3"/><rect width="1200" height="128" fill="#14282b"/>
+<g font-family="DejaVu Sans, sans-serif"><text x="55" y="45" fill="#8ad8ca" font-size="20" font-weight="bold" letter-spacing="3">BLACKSWANLABZ / KNOWLEDGE TRANSFER</text><text x="55" y="97" fill="white" font-size="42" font-weight="bold">A. What do we see?</text>
+<text x="55" y="168" fill="#425455" font-size="23">TASK EX-001  /  v1  /  Synthetic training example — not evidence</text>
+<rect x="55" y="203" width="515" height="278" rx="18" fill="white" stroke="#ccd6d2" stroke-width="2"/>
+<rect x="590" y="203" width="555" height="278" rx="18" fill="white" stroke="#ccd6d2" stroke-width="2"/>
+<text x="83" y="247" fill="#425455" font-size="24" font-weight="bold">SYSTEM RECORD</text><rect x="102" y="275" width="416" height="151" rx="10" fill="#192c2f"/><text x="310" y="372" fill="#ffbd9f" text-anchor="middle" font-size="82" font-weight="bold">−8</text><text x="310" y="453" fill="#425455" font-size="19" text-anchor="middle">Units recorded in inventory</text>
+<text x="618" y="247" fill="#425455" font-size="24" font-weight="bold">PHYSICAL LOCATION</text>
+<g fill="none" stroke="#537776" stroke-width="9" stroke-linejoin="round"><path d="M670 275V415H1010V275M670 336H1010M670 275H1010"/><path d="M650 420H1030" stroke-width="3"/></g><text x="840" y="386" font-size="41" text-anchor="middle" font-weight="bold" fill="#14282b">0 units</text><text x="867" y="453" fill="#425455" font-size="19" text-anchor="middle">Location is empty in this scenario</text>
+<rect x="55" y="500" width="1090" height="118" rx="15" fill="#fff1d8" stroke="#e4c385"/>
+<text x="83" y="541" font-size="24" fill="#725113" font-weight="bold">The expected baseline and the observation disagree.</text><text x="83" y="580" font-size="22" fill="#583e0c">If 40 units arrived unregistered and 8 were actually removed, 32 should remain.</text>
+<rect x="55" y="637" width="1090" height="111" rx="15" fill="#e5eeeb"/>
+<text x="83" y="678" font-size="25" fill="#14282b" font-weight="bold">Cause: UNKNOWN</text><text x="83" y="717" font-size="22" fill="#14282b">Ask: Was a withdrawal recorded but left incomplete? Check the evidence.</text>
+<text x="55" y="782" fill="#425455" font-size="17">Illustration only. Preserve actual observations separately. Do not modify live records.</text></g>
+</svg>

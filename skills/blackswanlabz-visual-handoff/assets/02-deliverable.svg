@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc" width="1200" height="800" viewBox="0 0 1200 800">
+<title id="title">Visual B: expected verified deliverable</title><desc id="desc">Synthetic example. Expected completion is an authorized reconciliation supported by physical and transaction evidence, or a documented escalation if unresolved. Zero and negative eight alone do not establish a corrected count.</desc>
+<rect width="1200" height="800" fill="#f4f5f3"/><rect width="1200" height="128" fill="#14282b"/>
+<g font-family="DejaVu Sans, sans-serif"><text x="55" y="45" fill="#8ad8ca" font-size="20" font-weight="bold" letter-spacing="3">BLACKSWANLABZ / KNOWLEDGE TRANSFER</text><text x="55" y="97" fill="white" font-size="42" font-weight="bold">B. What should the deliverable show?</text>
+<text x="55" y="168" fill="#425455" font-size="23">TASK EX-001  /  v1  /  Expected only — not actual proof</text>
+<rect x="55" y="200" width="1090" height="122" rx="16" fill="white" stroke="#ccd6d2" stroke-width="2"/>
+<text x="82" y="240" fill="#425455" font-size="22" font-weight="bold">CHECK THE TWO SOURCES</text>
+<rect x="82" y="257" width="475" height="46" rx="8" fill="#e5eeeb"/><text x="320" y="287" font-size="22" text-anchor="middle" fill="#14282b">Physical state: verified count</text>
+<rect x="643" y="257" width="475" height="46" rx="8" fill="#e5eeeb"/><text x="880" y="287" font-size="22" text-anchor="middle" fill="#14282b">System state: verified transactions</text>
+<path d="M320 322V350H600V373M880 322V350H600" stroke="#507775" fill="none" stroke-width="4"/>
+<rect x="300" y="366" width="600" height="57" rx="14" fill="#14282b"/><text x="600" y="403" font-size="22" text-anchor="middle" fill="white" font-weight="bold">Can the owner resolve the discrepancy?</text>
+<path d="M600 423V453H320V476M600 453H880V476" stroke="#507775" fill="none" stroke-width="4"/>
+<rect x="55" y="473" width="530" height="188" rx="15" fill="#dff1e7" stroke="#85bca0" stroke-width="2"/>
+<rect x="615" y="473" width="530" height="188" rx="15" fill="#fff1d8" stroke="#e4c385" stroke-width="2"/>
+<text x="84" y="517" fill="#18553b" font-size="25" font-weight="bold">YES — reconciled</text><text x="84" y="556" font-size="22" fill="#233f33">• Authorized correction, if needed</text><text x="84" y="591" font-size="22" fill="#233f33">• Verified record matches evidence</text><text x="84" y="626" font-size="22" fill="#233f33">• Owner and evidence reference saved</text>
+<text x="644" y="517" fill="#725113" font-size="25" font-weight="bold">NO — escalated, not verified</text><text x="644" y="556" font-size="22" fill="#583e0c">• Discrepancy remains open</text><text x="644" y="591" font-size="22" fill="#583e0c">• Owner / next action assigned</text><text x="644" y="626" font-size="22" fill="#583e0c">• No guessed or unauthorized edit</text>
+<text x="55" y="711" font-size="24" font-weight="bold" fill="#14282b">Acceptance: independent evidence + explicit owner decision.</text><text x="55" y="750" fill="#425455" font-size="21">Learner explains both outcomes and demonstrates a new case safely.</text>
+<text x="55" y="782" fill="#425455" font-size="17">Illustration only. No fixed final count assumed. Actual acceptance remains pending.</text></g>
+</svg>
