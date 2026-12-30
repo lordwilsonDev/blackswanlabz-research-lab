@@ -13,6 +13,7 @@ Read in this order.
 - [Use BlackSwanLabz with your own AI](resources/using-with-your-ai.md): quick start and copy-paste agent instruction for the 50-Question OS Bootstrap; a procedure, not evidence.
 
 - [Visual Handoff skill](skills/blackswanlabz-visual-handoff/SKILL.md): Whole-business Knowledge Transfer Kit addendum for paired situation/expected-deliverable visuals, cross-department handoffs, accessible teach-back and independent verification. [Department playbook](skills/blackswanlabz-visual-handoff/references/department-playbook.md) includes finance, IT, production, receiving, reception, operations, logistics and other functions; a procedure, not evidence of deployment.
+- [Universal Workforce Interoperability](skills/blackswanlabz-workforce-interoperability/SKILL.md): Task-level cross-role learning, scoped authority, independent evidence, seven values and redundancy; linked pinned Skill Foundry package and synthetic tests. Not operational deployment evidence.
 
 ## Thesis
 - [The Intelligence Infrastructure Mismatch](00-thesis/intelligence-infrastructure-mismatch.md): the problem statement; capability is scaling faster than the economy can absorb it.
