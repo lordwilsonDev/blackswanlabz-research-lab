@@ -6,7 +6,9 @@ captured: 2026-09-28
 status: archived
 ---
 
-# FCVE — Formal Claim Verification Engine (archived 2026-09-19)
+# FCVE — Formal Claim Verification Engine
+
+> Update 2026-12-31: the main branch unchanged since 2026-09-19; later work sits on separate branches (latest 2026-12-28). This page still describes the pinned commit in its header, captured 2026-09-28; the branch work has not been reviewed here.
 
 ## What it did
 

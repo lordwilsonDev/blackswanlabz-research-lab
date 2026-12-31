@@ -35,12 +35,13 @@ Read in this order.
 - [Adaptive Infrastructure](02-frameworks/adaptive-infrastructure.md): the system owns the workflow; the model is a swappable worker.
 - [Axiom Inversion Logic (AIL)](02-frameworks/axiom-inversion-logic.md): invert an assumption a field treats as settled and ask what would have to be true.
 - [Mixture of Inversion Experts (MoIE)](02-frameworks/moie.md): a five-agent sequence that turns an AIL inversion into a falsifiable hypothesis.
+- [Private, Federated Organizational Ecosystem](02-frameworks/federated-organizational-ecosystem.md): a concept for organizations sharing work through authorized gateways; not yet a demonstrated system.
 - [North Star](02-frameworks/north-star.md): the one-sentence goal and the five parts of the architecture that serve it.
 - [Operating prompt](02-frameworks/model-operating-prompt.md): a prompt that briefs another model on how to work in this lab without outside peer review; untested.
 
 ## Systems
 - [Evidence Explorer v1](03-systems/evidence-explorer.md): built and owner-privately deployed; interactive source-backed collection with a creation-session validation record. This does not upgrade the underlying research claims.
-- [FCVE, Formal Claim Verification Engine](03-systems/fcve.md): archived 2026-09-19; turned a mathematical claim into an auditable evidence package.
+- [FCVE, Formal Claim Verification Engine](03-systems/fcve.md): main branch unchanged since 2026-09-19; later work sits on separate branches (latest 2026-12-28); turned a mathematical claim into an auditable evidence package.
 - [The Ethos System](03-systems/ethos-system.md): the seven principles as software you can ask (allow, pause, refuse), with an immune system that proves it hasn't been altered.
 - [Ethos executive summary](03-systems/ethos-executive-summary.md): the generated plain-language report of its latest test run, including every gap it can't yet prove.
 - [FDE Kernel skills](03-systems/fde-kernel.md): a mission state machine and bounded Gateway packaged as Claude Code skills; not yet public.

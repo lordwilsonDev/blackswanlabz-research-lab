@@ -5,7 +5,7 @@ description: Task-level cross-role learning and verification for the Knowledge T
 
 # Universal Workforce Interoperability Protocol v1.1 — Task Competency Assessments
 
-**Design specification, not evidence of workforce deployment.** 2026-12-29. BlackSwanLabz / Wilson Lorr. Free for the people. Built with love.
+**Design specification, not evidence of workforce deployment.** 2026-12-29. BlackSwanLabz / Lord Wilson. Free for the people. Built with love.
 
 The role is a bundle of authorized task capabilities. Translate organizational knowledge into bounded tasks, visual contracts, accessible learning, independent evaluation and scoped human approval. Any role can be a starting or destination role; qualified and restricted responsibilities remain under applicable controls. Never imply that the playbook, AI assistance, or a test result grants access or competence.
 

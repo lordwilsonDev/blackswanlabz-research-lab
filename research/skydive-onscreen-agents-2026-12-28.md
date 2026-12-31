@@ -1,4 +1,4 @@
-<!-- Filed to blackswanlabz-research-lab on 2026-12-28 at Wilson Lorr's direction. Deep-research report: Skydive (OpenAI) and the state of the art in real-time on-screen AI agents — how they act on the screen, every major lab, product, and open-source project, with sources. -->
+<!-- Filed to blackswanlabz-research-lab on 2026-12-28 at Lord Wilson's direction. Deep-research report: Skydive (OpenAI) and the state of the art in real-time on-screen AI agents — how they act on the screen, every major lab, product, and open-source project, with sources. -->
 
 # State of the Art in AI Systems That Act Directly On the User's Screen in Real Time
 **Research date: 28 December 2026 (CST) — for BlackSwanLabz research**

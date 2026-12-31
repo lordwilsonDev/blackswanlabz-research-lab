@@ -1,8 +1,14 @@
-<!-- Filed to blackswanlabz-research-lab on 2026-12-28 at Wilson Lorr's direction. Concept document as received from Wilson (main chat, 2026-12-28); body verbatim below the filing header inside the file. Status per the document itself: a coherent architectural concept, not yet a demonstrated system. -->
+---
+source: pasted by Lord Wilson into the main chat, saved verbatim
+captured: 2026-12-28
+status: pending
+---
+
+<!-- Filed to blackswanlabz-research-lab on 2026-12-28 at Lord Wilson's direction. Concept document as received from Wilson (main chat, 2026-12-28); body verbatim below the filing header inside the file. Status per the document itself: a coherent architectural concept, not yet a demonstrated system. -->
 
 # Private, Federated Organizational Ecosystem — AS RECEIVED 2026-12-28
 
-Provenance (filing note, not part of the source): pasted by Wilson Lorr into the main chat on 2026-12-28 (~2:27 AM CT) and saved verbatim. Status per the document itself: a coherent architectural concept — not yet a demonstrated system. Filed under Wilson's standing direction to log everything to Drive.
+Provenance (filing note, not part of the source): pasted by Lord Wilson into the main chat on 2026-12-28 (~2:27 AM CT) and saved verbatim. Status per the document itself: a coherent architectural concept — not yet a demonstrated system. Filed under Wilson's standing direction to log everything to Drive.
 
 ---
 

@@ -5,7 +5,7 @@ description: Convert an incident, procedure, task or spoken instruction into a s
 
 # BlackSwanLabz Visual Handoff — Knowledge Transfer Kit addendum v2 — whole-business edition
 
-**Intelligence. Free for the people. Built with love.** A portable procedure, not proof of operational effectiveness. Keep the existing seven-document kit and Universal FDE gates intact. Author: BlackSwanLabz / Wilson Lorr, 2026-12-29.
+**Intelligence. Free for the people. Built with love.** A portable procedure, not proof of operational effectiveness. Keep the existing seven-document kit and Universal FDE gates intact. Author: BlackSwanLabz / Lord Wilson, 2026-12-29.
 
 ## Objective
 
