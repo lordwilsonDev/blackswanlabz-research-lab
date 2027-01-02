@@ -4,6 +4,16 @@
 
 > **Intelligence is becoming abundant. Verification isn't. This lab is what one builder made of that idea.**
 
+## Language editions
+
+Localized editions of this laboratory (each pinned to a canonical commit and verified mechanically):
+
+- [简体中文 (zh-CN)](https://github.com/lordwilsonDev/blackswanlabz-research-lab-zh-CN)
+- [Español (es)](https://github.com/lordwilsonDev/blackswanlabz-research-lab-es)
+- [हिन्दी (hi)](https://github.com/lordwilsonDev/blackswanlabz-research-lab-hi)
+- [Português (pt)](https://github.com/lordwilsonDev/blackswanlabz-research-lab-pt)
+- [Kiswahili (sw)](https://github.com/lordwilsonDev/blackswanlabz-research-lab-sw)
+
 ## Why This Is Free
 
 **BlackSwanLabz is shared freely because the purpose is to make powerful research, engineering, and organizational capabilities accessible to people who could not otherwise afford to build them.** The goal is to help people learn, create, solve real problems, and improve their lives—not to make access to the starting point a privilege.
